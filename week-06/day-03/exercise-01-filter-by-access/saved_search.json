@@ -1,0 +1,101 @@
+{
+ "about": "The course's saved search results for exercise 1, read when the index cannot be searched, or when cell 1's USE_SAVED is True. For each of the three questions, 'ranked' holds the 6 passages nearest to it, nearest first, with no filter, as the course chose them; the top 3 of the first and third questions are the live run of course.trainer.passages_index on 2026-12-12, in a learner's account, and the rest of each list is the course's choice. The saved search applies the access filter to this list as a standard endpoint does: it keeps a passage only when its access_label is exactly one of the labels, then takes the first 3. The passages labelled public are IRS Publication 556 (https://www.irs.gov/publications/p556), as split into course.procedures.passages on 2026-12-08. The two documents labelled restricted are made up by the course: they stand for internal procedures and are not IRS documents.",
+ "ranked": {
+  "Who checks a return before an examiner starts the examination?": [
+   "internal-selection-review-001",
+   "publication-556-008",
+   "publication-556-019",
+   "publication-556-003",
+   "internal-repeat-screening-001",
+   "publication-556-013"
+  ],
+  "What happens if the same items were examined in an earlier year?": [
+   "publication-556-018",
+   "internal-repeat-screening-001",
+   "publication-556-019",
+   "publication-556-008",
+   "publication-556-017",
+   "publication-556-013"
+  ],
+  "How does the IRS choose which returns to examine?": [
+   "publication-556-003",
+   "publication-556-019",
+   "publication-556-009",
+   "internal-selection-review-001",
+   "publication-556-008",
+   "publication-556-010"
+  ]
+ },
+ "passages": {
+  "publication-556-009": {
+   "passage_id": "publication-556-009",
+   "document": "Publication 556",
+   "section": "Examination selection criteria",
+   "text": "Your return may be selected for examination on the basis of computer scoring. A computer program called the Discriminant Inventory Function System (DIF) assigns a numeric score to each individual and some corporate tax returns after they have been processed. If your return is selected because of a high score under the DIF system, the potential is high that an examination of your return will result in a change to your income tax liability.\n\nYour return may also be selected for examination on the basis of information received from third-party documentation, such as Forms 1099 and W-2, that does not match the information reported on your return. Or, your return may be selected to address both the questionable treatment of an item and to study the behavior of similar taxpayers (a market segment) in handling a tax issue.\n\nIn addition, your return may be selected as a result of information received from other sources on potential noncompliance with the tax laws or inaccurate filing. This information can come from a number of sources, including newspapers, public records, and individuals. The information is evaluated for reliability and accuracy before it is used as the basis of an examination or investigation.",
+   "access_label": "public"
+  },
+  "internal-selection-review-001": {
+   "passage_id": "internal-selection-review-001",
+   "document": "Internal procedure: selection review",
+   "section": "Before a selected return goes to an examiner",
+   "text": "Made up by the course for training. This is not an IRS document. A return that the case-selection model ranks for review goes first to a selection reviewer, not to an examiner. The reviewer reads the return and the three features that moved its score most. The reviewer sends the return to an examiner only when a second reviewer agrees. Each examiner group takes at most 40 selected returns from one market segment in a month.",
+   "access_label": "restricted"
+  },
+  "publication-556-008": {
+   "passage_id": "publication-556-008",
+   "document": "Publication 556",
+   "section": "Examination of Returns",
+   "text": "Your return may be examined for a variety of reasons, and the examination may take place in any one of several ways. After the examination, if any changes to your tax are proposed, you can either agree with those changes and pay any additional tax you may owe, or you can disagree with the changes and appeal the decision.",
+   "access_label": "public"
+  },
+  "publication-556-019": {
+   "passage_id": "publication-556-019",
+   "document": "Publication 556",
+   "section": "The Examination",
+   "text": "An examination usually begins when you are notified that your return has been selected. The IRS will tell you which records you will need. The examination can proceed more easily if you gather your records before any interview.\n\nAny proposed changes to your return will be explained to you or your authorized representative. It is important that you understand the reasons for any proposed changes. You should not hesitate to ask about anything that is unclear to you.\n\nThe IRS must follow the tax laws set forth by Congress in the Internal Revenue Code. The IRS also follows Treasury Regulations, other rules, and procedures that were written to administer the tax laws and court decisions. However, the IRS can lose cases that involve taxpayers with the same issue and still apply its interpretation of the law to your situation.\n\nMost taxpayers agree to changes proposed by examiners, and the examinations are closed at this level. If you do not agree, you can appeal any proposed change by following the procedures provided to you by the IRS. A more complete discussion of appeal rights is found later under Appeal Rights.",
+   "access_label": "public"
+  },
+  "publication-556-010": {
+   "passage_id": "publication-556-010",
+   "document": "Publication 556",
+   "section": "Notice of IRS contact of third parties",
+   "text": "The IRS must give you reasonable notice before contacting other persons about your tax matters. You must be given reasonable notice in advance that, in examining or collecting your tax liability, the IRS may contact third parties such as your neighbors, banks, employers, or employees. The IRS must also give you notice of specific contacts by providing you with a record of persons contacted on both a periodic basis and upon your request.\n\nThis provision does not apply:\n\nTo any pending criminal investigation,\n\nWhen providing notice would jeopardize collection of any tax liability,\n\nWhere providing notice may result in reprisal against any person, or\n\nWhen you authorized the contact.",
+   "access_label": "public"
+  },
+  "publication-556-013": {
+   "passage_id": "publication-556-013",
+   "document": "Publication 556",
+   "section": "If Your Return Is Examined",
+   "text": "Some examinations are handled entirely by mail. Examinations not handled by mail can take place in your home, your place of business, an Internal Revenue office, or the office of your authorized representative. If the time, place, or method is not convenient for you, the examiner will try to work out something more suitable. However, the IRS makes the final determination of when, where, and how the examination will take place.\n\nThroughout the examination, you can act on your own behalf or have someone represent you or accompany you. If you filed a joint return, either you or your spouse, or both, can meet with the IRS. The person representing you can be any federally authorized practitioner, including an attorney, a certified public accountant, an enrolled agent (a person enrolled to practice before the IRS), an enrolled actuary, or the person who prepared the return and signed it as the preparer.\n\nIf you want someone to represent you in your absence, you must furnish that person with proper written authorization. You can use Form 2848 or any other properly written authorization. If you want to consult with an attorney, a certified public accountant, an enrolled agent, or any other person permitted to represent a taxpayer during an interview for examining a tax return or collecting tax, you should make arrangements with that person to be available for the interview. In most cases, the IRS must suspend the interview and reschedule it. The IRS cannot suspend the interview if you are there because of an administrative summons.",
+   "access_label": "public"
+  },
+  "publication-556-018": {
+   "passage_id": "publication-556-018",
+   "document": "Publication 556",
+   "section": "Repeat examinations",
+   "text": "The IRS tries to avoid repeat examinations of the same items, but sometimes this happens. If your tax return was examined for the same items in either of the 2 previous years and no change was proposed to your tax liability, please contact the IRS as soon as possible to see if the examination should be discontinued.",
+   "access_label": "public"
+  },
+  "internal-repeat-screening-001": {
+   "passage_id": "internal-repeat-screening-001",
+   "document": "Internal procedure: repeat examination screening",
+   "section": "Screening for a repeat examination",
+   "text": "Made up by the course for training. This is not an IRS document. Before an examination is opened, the group manager searches the case history for an examination of the same items in the 2 previous years. If one closed with no change, the manager stops the new examination and writes the reason in the case file. The examiner is told only that the case was closed at screening.",
+   "access_label": "restricted"
+  },
+  "publication-556-017": {
+   "passage_id": "publication-556-017",
+   "document": "Publication 556",
+   "section": "Transfers to another area",
+   "text": "Generally, your return is examined in the area where you live. But if your return can be examined more quickly and conveniently in another area, such as where your books and records are located, you can ask to have the case transferred to that area.",
+   "access_label": "public"
+  },
+  "publication-556-003": {
+   "passage_id": "publication-556-003",
+   "document": "Publication 556",
+   "section": "Introduction",
+   "text": "The Internal Revenue Service (IRS) accepts most federal tax returns as filed. However, the IRS examines (or audits) some returns to determine if income, expenses, and credits are being reported accurately.\n\nIf your return is selected for examination, it does not suggest that you made an error or are dishonest. Returns are chosen by computerized screening, by random sample, or by an income document matching program. See Examination selection criteria, later. You should also know that many examinations result in a refund or acceptance of the tax return without change.\n\nThis publication discusses general rules and procedures that the IRS follows in examinations. It explains what happens during an examination and your appeal rights, both within the IRS and in the federal court system. It also explains how to file a claim for refund of tax you already paid.\n\nAs a taxpayer, you have the right to be treated fairly, professionally, promptly, and courteously by IRS employees. Publication 1, Your Rights as a Taxpayer, explains your rights when dealing with the IRS.",
+   "access_label": "public"
+  }
+ }
+}

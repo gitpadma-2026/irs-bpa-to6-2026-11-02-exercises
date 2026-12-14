@@ -1,0 +1,712 @@
+{
+ "about": "The kept answer of exercise 1, as the notebook's values after cell 8. The top 3 lists are copied from a live run in Databricks on 2026-12-12, as a learner, on the AI Search index; the schema and index name are the example's (decisions.md, Where it ran).",
+ "schema": "learner_07",
+ "index_name": "course.trainer.passages_index",
+ "questions": [
+  {
+   "question_id": 1,
+   "question": "A taxpayer wants to tape the audit interview. What do they have to do first?",
+   "expected_document": "Publication 556",
+   "expected_section": "Recordings",
+   "expected_answer": "Ask in writing, tell the examiner 10 days in advance, and bring their own recording equipment.",
+   "row": 1
+  },
+  {
+   "question_id": 2,
+   "question": "Can an audit be moved to the city where the taxpayer's business records are kept?",
+   "expected_document": "Publication 556",
+   "expected_section": "Transfers to another area",
+   "expected_answer": "Yes. The taxpayer can ask to have the case transferred to that area if the return can be examined more quickly and conveniently there.",
+   "row": 2
+  },
+  {
+   "question_id": 3,
+   "question": "Which form gets a taxpayer a copy of a return they filed some years ago, and is there a charge?",
+   "expected_document": "Publication 556",
+   "expected_section": "Requesting a copy of your tax return",
+   "expected_answer": "Form 4506. There is a fee, paid when the form is sent.",
+   "row": 3
+  },
+  {
+   "question_id": 4,
+   "question": "The taxpayer accepted the audit changes but has not paid yet. How long after the bill can they pay before more interest is added?",
+   "expected_document": "Publication 556",
+   "expected_section": "If You Agree",
+   "expected_answer": "10 business days from the billing date, or 21 calendar days if the amount due is less than $100,000.",
+   "row": 4
+  },
+  {
+   "question_id": 5,
+   "question": "Up to what amount can someone go to Appeals with a short letter instead of a formal written protest?",
+   "expected_document": "Publication 556",
+   "expected_section": "Small case request",
+   "expected_answer": "When the total amount for any tax period is not more than $25,000.",
+   "row": 5
+  },
+  {
+   "question_id": 6,
+   "question": "Once the IRS formally says more tax is owed, how many days does the taxpayer have to take the case to Tax Court?",
+   "expected_document": "Publication 556",
+   "expected_section": "90-day letter",
+   "expected_answer": "90 days from the date of the notice of deficiency, or 150 days if it is addressed to the taxpayer outside the United States.",
+   "row": 6
+  },
+  {
+   "question_id": 7,
+   "question": "Does the IRS have to warn a taxpayer before it asks their bank or employer about them?",
+   "expected_document": "Publication 556",
+   "expected_section": "Notice of IRS contact of third parties",
+   "expected_answer": "Yes, reasonable notice in advance, except in a pending criminal investigation, when notice would put collection at risk or may lead to reprisal, or when the taxpayer authorized the contact.",
+   "row": 7
+  },
+  {
+   "question_id": 8,
+   "question": "What does it cost to set up monthly payments for a tax bill the taxpayer cannot pay at once?",
+   "expected_document": "Publication 556",
+   "expected_section": "Installment Agreement Request",
+   "expected_answer": "$105 for an approved installment agreement, $52 with payments by electronic funds withdrawal, or a reduced $43 for income below a certain level.",
+   "row": 8
+  }
+ ],
+ "results": {
+  "1": {
+   "question": "A taxpayer wants to tape the audit interview. What do they have to do first?",
+   "top": [
+    {
+     "document": "Publication 556",
+     "section": "Recordings"
+    },
+    {
+     "document": "Publication 556",
+     "section": "The Examination"
+    },
+    {
+     "document": "Publication 556",
+     "section": "If Your Return Is Examined"
+    }
+   ]
+  },
+  "2": {
+   "question": "Can an audit be moved to the city where the taxpayer's business records are kept?",
+   "top": [
+    {
+     "document": "Publication 556",
+     "section": "Transfers to another area"
+    },
+    {
+     "document": "Publication 556",
+     "section": "Ministerial act"
+    },
+    {
+     "document": "Publication 556",
+     "section": "If Your Return Is Examined"
+    }
+   ]
+  },
+  "3": {
+   "question": "Which form gets a taxpayer a copy of a return they filed some years ago, and is there a charge?",
+   "top": [
+    {
+     "document": "Publication 556",
+     "section": "Requesting a copy of your tax return"
+    },
+    {
+     "document": "Publication 556",
+     "section": "Requesting a copy of your tax account information"
+    },
+    {
+     "document": "Publication 556",
+     "section": "Repeat examinations"
+    }
+   ]
+  },
+  "4": {
+   "question": "The taxpayer accepted the audit changes but has not paid yet. How long after the bill can they pay before more interest is added?",
+   "top": [
+    {
+     "document": "Publication 556",
+     "section": "If you later agree"
+    },
+    {
+     "document": "Publication 556",
+     "section": "If You Agree"
+    },
+    {
+     "document": "Publication 556",
+     "section": "Example 1"
+    }
+   ]
+  },
+  "5": {
+   "question": "Up to what amount can someone go to Appeals with a short letter instead of a formal written protest?",
+   "top": [
+    {
+     "document": "Publication 556",
+     "section": "Small case request"
+    },
+    {
+     "document": "Publication 556",
+     "section": "Protests and Small Case Requests"
+    },
+    {
+     "document": "Publication 556",
+     "section": "Written protest"
+    }
+   ]
+  },
+  "6": {
+   "question": "Once the IRS formally says more tax is owed, how many days does the taxpayer have to take the case to Tax Court?",
+   "top": [
+    {
+     "document": "Publication 556",
+     "section": "Tax Court"
+    },
+    {
+     "document": "Publication 556",
+     "section": "90-day letter"
+    },
+    {
+     "document": "Publication 556",
+     "section": "Refund or Credit of Overpayments Before Final Determination"
+    }
+   ]
+  },
+  "7": {
+   "question": "Does the IRS have to warn a taxpayer before it asks their bank or employer about them?",
+   "top": [
+    {
+     "document": "Publication 556",
+     "section": "Notice of IRS contact of third parties"
+    },
+    {
+     "document": "Publication 556",
+     "section": "Notice not mailed"
+    },
+    {
+     "document": "Publication 556",
+     "section": "The Examination"
+    }
+   ]
+  },
+  "8": {
+   "question": "What does it cost to set up monthly payments for a tax bill the taxpayer cannot pay at once?",
+   "top": [
+    {
+     "document": "Publication 556",
+     "section": "Installment Agreement Request"
+    },
+    {
+     "document": "Publication 556",
+     "section": "How To Stop Interest From Accruing"
+    },
+    {
+     "document": "Publication 556",
+     "section": "If you later agree"
+    }
+   ]
+  }
+ },
+ "marks": {
+  "1": "hit",
+  "2": "hit",
+  "3": "hit",
+  "4": "hit",
+  "5": "hit",
+  "6": "hit",
+  "7": "hit",
+  "8": "hit"
+ },
+ "i_predict": 2,
+ "row_9": {
+  "question": "The same deductions were checked last year with no change. Can the taxpayer ask to stop this new audit?",
+  "document": "Publication 556",
+  "section": "Repeat examinations"
+ },
+ "row_10": {
+  "question": "How much can be in dispute for the Tax Court's simpler route, where the decision is final?",
+  "document": "Publication 556",
+  "section": "Small tax case procedure"
+ },
+ "own_results": {
+  "9": {
+   "question": "The same deductions were checked last year with no change. Can the taxpayer ask to stop this new audit?",
+   "top": [
+    {
+     "document": "Publication 556",
+     "section": "Repeat examinations"
+    },
+    {
+     "document": "Publication 556",
+     "section": "The Examination"
+    },
+    {
+     "document": "IRS audits page",
+     "section": "How does the IRS conclude an audit?"
+    }
+   ]
+  },
+  "10": {
+   "question": "How much can be in dispute for the Tax Court's simpler route, where the decision is final?",
+   "top": [
+    {
+     "document": "Publication 556",
+     "section": "Small tax case procedure"
+    },
+    {
+     "document": "Publication 556",
+     "section": "Appeals to the Courts"
+    },
+    {
+     "document": "Publication 556",
+     "section": "Tax Court"
+    }
+   ]
+  }
+ },
+ "marks_own": {
+  "9": "hit",
+  "10": "hit"
+ },
+ "marked_ten": {
+  "marks": {
+   "1": "hit",
+   "2": "hit",
+   "3": "hit",
+   "4": "hit",
+   "5": "hit",
+   "6": "hit",
+   "7": "hit",
+   "8": "hit",
+   "9": "hit",
+   "10": "hit"
+  },
+  "hits": 10,
+  "rows": 10
+ },
+ "sections": [
+  [
+   "Publication 556",
+   "The IRS Mission"
+  ],
+  [
+   "Publication 556",
+   "Reminders"
+  ],
+  [
+   "Publication 556",
+   "Introduction"
+  ],
+  [
+   "Publication 556",
+   "Comments and suggestions"
+  ],
+  [
+   "Publication 556",
+   "Ordering forms and publications"
+  ],
+  [
+   "Publication 556",
+   "Tax questions"
+  ],
+  [
+   "Publication 556",
+   "Useful Items"
+  ],
+  [
+   "Publication 556",
+   "Examination of Returns"
+  ],
+  [
+   "Publication 556",
+   "Examination selection criteria"
+  ],
+  [
+   "Publication 556",
+   "Notice of IRS contact of third parties"
+  ],
+  [
+   "Publication 556",
+   "Taxpayer Advocate Service"
+  ],
+  [
+   "Publication 556",
+   "Comments from small business"
+  ],
+  [
+   "Publication 556",
+   "If Your Return Is Examined"
+  ],
+  [
+   "Publication 556",
+   "Third party authorization"
+  ],
+  [
+   "Publication 556",
+   "Confidentiality privilege (1)"
+  ],
+  [
+   "Publication 556",
+   "Recordings"
+  ],
+  [
+   "Publication 556",
+   "Transfers to another area"
+  ],
+  [
+   "Publication 556",
+   "Repeat examinations"
+  ],
+  [
+   "Publication 556",
+   "The Examination"
+  ],
+  [
+   "Publication 556",
+   "If You Agree"
+  ],
+  [
+   "Publication 556",
+   "If You Do Not Agree"
+  ],
+  [
+   "Publication 556",
+   "Fast track mediation"
+  ],
+  [
+   "Publication 556",
+   "30-day letter and 90-day letter"
+  ],
+  [
+   "Publication 556",
+   "90-day letter"
+  ],
+  [
+   "Publication 556",
+   "Suspension of interest and penalties"
+  ],
+  [
+   "Publication 556",
+   "Seeking relief from improperly assessed interest"
+  ],
+  [
+   "Publication 556",
+   "If you later agree"
+  ],
+  [
+   "Publication 556",
+   "How To Stop Interest From Accruing"
+  ],
+  [
+   "Publication 556",
+   "Payment or Deposit"
+  ],
+  [
+   "Publication 556",
+   "Notice not mailed"
+  ],
+  [
+   "Publication 556",
+   "Notice mailed"
+  ],
+  [
+   "Publication 556",
+   "Using a Deposit To Pay the Tax"
+  ],
+  [
+   "Publication 556",
+   "Installment Agreement Request"
+  ],
+  [
+   "Publication 556",
+   "Interest Netting"
+  ],
+  [
+   "Publication 556",
+   "Abatement of Interest Due to Error or Delay by the IRS"
+  ],
+  [
+   "Publication 556",
+   "Ministerial act"
+  ],
+  [
+   "Publication 556",
+   "Managerial act"
+  ],
+  [
+   "Publication 556",
+   "How to request abatement of interest"
+  ],
+  [
+   "Publication 556",
+   "Tax Court can review failure to abate interest"
+  ],
+  [
+   "Publication 556",
+   "Abatement of Interest for Individuals Affected by Presidentially Declared Disasters or Military or Terrorist Actions"
+  ],
+  [
+   "Publication 556",
+   "Offer in Compromise"
+  ],
+  [
+   "Publication 556",
+   "Appeal Rights"
+  ],
+  [
+   "Publication 556",
+   "Appeal Within the IRS"
+  ],
+  [
+   "Publication 556",
+   "Protests and Small Case Requests"
+  ],
+  [
+   "Publication 556",
+   "Written protest"
+  ],
+  [
+   "Publication 556",
+   "Small case request"
+  ],
+  [
+   "Publication 556",
+   "Representation"
+  ],
+  [
+   "Publication 556",
+   "Confidentiality privilege (2)"
+  ],
+  [
+   "Publication 556",
+   "Appeals to the Courts"
+  ],
+  [
+   "Publication 556",
+   "Prohibition on requests to taxpayers to give up rights to bring civil action"
+  ],
+  [
+   "Publication 556",
+   "Burden of proof"
+  ],
+  [
+   "Publication 556",
+   "Use of statistical information"
+  ],
+  [
+   "Publication 556",
+   "Penalties"
+  ],
+  [
+   "Publication 556",
+   "Recovering litigation or administrative costs"
+  ],
+  [
+   "Publication 556",
+   "Prevailing party"
+  ],
+  [
+   "Publication 556",
+   "Reasonable litigation costs"
+  ],
+  [
+   "Publication 556",
+   "Reasonable administrative costs"
+  ],
+  [
+   "Publication 556",
+   "Timing of costs"
+  ],
+  [
+   "Publication 556",
+   "Net worth requirements"
+  ],
+  [
+   "Publication 556",
+   "Qualified offer rule"
+  ],
+  [
+   "Publication 556",
+   "Qualified offer"
+  ],
+  [
+   "Publication 556",
+   "Qualified offer period"
+  ],
+  [
+   "Publication 556",
+   "Attorney fees"
+  ],
+  [
+   "Publication 556",
+   "Jurisdiction for determination of employment status"
+  ],
+  [
+   "Publication 556",
+   "Section 530(a) of the Revenue Act of 1978"
+  ],
+  [
+   "Publication 556",
+   "Tax Court review of request for relief from joint and several liability on a joint return"
+  ],
+  [
+   "Publication 556",
+   "Tax Court"
+  ],
+  [
+   "Publication 556",
+   "Withdrawal of notice of deficiency"
+  ],
+  [
+   "Publication 556",
+   "Small tax case procedure"
+  ],
+  [
+   "Publication 556",
+   "Motion to request redetermination of interest"
+  ],
+  [
+   "Publication 556",
+   "District Court and Court of Federal Claims"
+  ],
+  [
+   "Publication 556",
+   "Refund or Credit of Overpayments Before Final Determination"
+  ],
+  [
+   "Publication 556",
+   "Claims for Refund"
+  ],
+  [
+   "Publication 556",
+   "Requesting a copy of your tax return"
+  ],
+  [
+   "Publication 556",
+   "Requesting a copy of your tax account information"
+  ],
+  [
+   "Publication 556",
+   "Penalty for erroneous claim for refund"
+  ],
+  [
+   "Publication 556",
+   "Time for Filing a Claim for Refund"
+  ],
+  [
+   "Publication 556",
+   "Disaster area claims for refund"
+  ],
+  [
+   "Publication 556",
+   "Postponed refund deadlines"
+  ],
+  [
+   "Publication 556",
+   "Nonfilers can get refund of overpayments paid within 3-year period"
+  ],
+  [
+   "Publication 556",
+   "Claim for refund by estates electing the installment method of payment"
+  ],
+  [
+   "Publication 556",
+   "Protective claim for refund"
+  ],
+  [
+   "Publication 556",
+   "Exceptions"
+  ],
+  [
+   "Publication 556",
+   "Special refunds"
+  ],
+  [
+   "Publication 556",
+   "Periods of financial disability"
+  ],
+  [
+   "Publication 556",
+   "Limit on Amount of Refund"
+  ],
+  [
+   "Publication 556",
+   "Example 1"
+  ],
+  [
+   "Publication 556",
+   "Example 2"
+  ],
+  [
+   "Publication 556",
+   "Claim filed after the 3-year period"
+  ],
+  [
+   "Publication 556",
+   "Example"
+  ],
+  [
+   "Publication 556",
+   "Processing Claims for Refund"
+  ],
+  [
+   "Publication 556",
+   "Explanation of Any Claim for Refund Disallowance"
+  ],
+  [
+   "Publication 556",
+   "Reduced Refund"
+  ],
+  [
+   "Publication 556",
+   "Offset of past-due state income tax obligations against overpayments"
+  ],
+  [
+   "Publication 556",
+   "Past-due, legally enforceable state income tax obligation"
+  ],
+  [
+   "Publication 556",
+   "Offset priorities"
+  ],
+  [
+   "Publication 556",
+   "Injured spouse exception"
+  ],
+  [
+   "Publication 556",
+   "Relief from joint and several liability on a joint return"
+  ],
+  [
+   "Publication 556",
+   "Form 8857"
+  ],
+  [
+   "Publication 556",
+   "How To Get Tax Help"
+  ],
+  [
+   "Publication 556",
+   "Free help with your tax return"
+  ],
+  [
+   "Publication 556",
+   "The Taxpayer Advocate Service Is Here to Help You"
+  ],
+  [
+   "Publication 556",
+   "What can TAS do for you?"
+  ],
+  [
+   "Publication 556",
+   "How can you reach us?"
+  ],
+  [
+   "Publication 556",
+   "How else does TAS help taxpayers?"
+  ],
+  [
+   "Publication 556",
+   "Low Income Taxpayer Clinics"
+  ]
+ ]
+}

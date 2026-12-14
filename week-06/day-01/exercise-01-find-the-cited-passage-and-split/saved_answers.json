@@ -1,0 +1,29 @@
+{
+  "about": "The trainer's saved answers to the two questions of cell 1. Cell 1 shows one when the course's chat model gives no answer, or an answer that names none of the passages it was given. Each answer cites Publication 556 (09/2013), Examination of Returns, Appeal Rights, and Claims for Refund, a public IRS publication, by its document and section. The course wrote these before the trainer's run; the trainer replaces them with the answers of that run before the day.",
+  "answers": [
+    {
+      "question": "A taxpayer's return was examined for the same items two years ago, and no change was proposed. What should the taxpayer do now?",
+      "answer": "The IRS tries to avoid repeat examinations of the same items. If the return was examined for the same items in either of the 2 previous years and no change was proposed, the taxpayer should contact the IRS as soon as possible to see if the examination should be discontinued [Publication 556, Repeat examinations].",
+      "passages": [
+        {"document": "Publication 556", "section": "Repeat examinations"},
+        {"document": "Publication 556", "section": "Examination selection criteria"},
+        {"document": "Publication 556", "section": "Transfers to another area"}
+      ],
+      "cited": [
+        {"document": "Publication 556", "section": "Repeat examinations"}
+      ]
+    },
+    {
+      "question": "How does a computer score help choose a return for examination?",
+      "answer": "A computer program, the Discriminant Inventory Function System (DIF), gives a numeric score to each individual return and some corporate returns after they are processed [Publication 556, Examination selection criteria]. If a return is selected because of a high DIF score, the potential is high that an examination will change the tax liability [Publication 556, Examination selection criteria].",
+      "passages": [
+        {"document": "Publication 556", "section": "Examination selection criteria"},
+        {"document": "Publication 556", "section": "Repeat examinations"},
+        {"document": "Publication 556", "section": "The Examination"}
+      ],
+      "cited": [
+        {"document": "Publication 556", "section": "Examination selection criteria"}
+      ]
+    }
+  ]
+}

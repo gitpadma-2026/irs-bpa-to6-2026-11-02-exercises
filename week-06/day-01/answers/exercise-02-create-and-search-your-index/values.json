@@ -1,0 +1,105 @@
+{
+ "_note": "The kept answer. Its three top-3 lists are what the live index returned for these questions on 2026-12-08 (a learner's index of the course's passages and the IRS audits page split by sections), with the learner's number shown as 07.",
+ "schema": "learner_07",
+ "passages_table": "course.learner_07.passages",
+ "index_name": "course.learner_07.passages_index",
+ "i_predict": "yes",
+ "index": {
+  "exists": true,
+  "ready": true,
+  "state": "ONLINE_NO_PENDING_UPDATE",
+  "columns": [
+   "passage_id",
+   "document",
+   "section",
+   "text",
+   "access_label"
+  ]
+ },
+ "split_documents": [
+  "IRS audits page"
+ ],
+ "searches": [
+  {
+   "question": "Do I have to sign anything if I accept the audit results?",
+   "answered_by": "1",
+   "top": [
+    {
+     "passage_id": "irs-audits-page-02",
+     "document": "IRS audits page",
+     "section": "What happens when I agree with the audit findings?",
+     "text": "If you agree with the audit findings, you will be asked to sign the examination report or a similar form depending upon the type of audit conducted.\n\nIf you owe money, there are several payment options available. Publication 594, The IRS Collection Process PDF, explains the collection process in detail.",
+     "access_label": "public"
+    },
+    {
+     "passage_id": "irs-audits-page-01",
+     "document": "IRS audits page",
+     "section": "How does the IRS conclude an audit?",
+     "text": "An audit can be concluded in three ways:\n\nNo change: an audit in which you have substantiated all of the items being reviewed and results in no changes.\n\nAgreed: an audit where the IRS proposed changes and you understand and agree with the changes.\n\nDisagreed: an audit where the IRS has proposed changes and you understand but disagree with the changes.",
+     "access_label": "public"
+    },
+    {
+     "passage_id": "publication-556-023",
+     "document": "Publication 556",
+     "section": "30-day letter and 90-day letter",
+     "text": "Within a few weeks after your closing conference with the examiner and/or supervisor, you will receive a package with:\n\nA letter (known as a 30-day letter) notifying you of your right to appeal the proposed changes within 30 days,\n\nA copy of the examination report explaining the examiner's proposed changes,\n\nAn agreement or waiver form, and\n\nA copy of Publication 5.\n\nYou generally have 30 days from the date of the 30-day letter to tell the IRS whether you will accept or appeal the proposed changes. The letter will explain what steps you should take, depending on which action you choose. Be sure to follow the instructions carefully. Appeal Rights are explained later.",
+     "access_label": "public"
+    }
+   ]
+  },
+  {
+   "question": "What paperwork do I put my name on once I accept what the examiner found?",
+   "answered_by": "1",
+   "top": [
+    {
+     "passage_id": "irs-audits-page-02",
+     "document": "IRS audits page",
+     "section": "What happens when I agree with the audit findings?",
+     "text": "If you agree with the audit findings, you will be asked to sign the examination report or a similar form depending upon the type of audit conducted.\n\nIf you owe money, there are several payment options available. Publication 594, The IRS Collection Process PDF, explains the collection process in detail.",
+     "access_label": "public"
+    },
+    {
+     "passage_id": "publication-556-016",
+     "document": "Publication 556",
+     "section": "Recordings",
+     "text": "You can make an audio recording of the examination interview. Your request to record the interview should be made in writing. You must notify the examiner 10 days in advance and bring your own recording equipment. The IRS also can record an interview. If the IRS initiates the recording, you must be notified 10 days in advance and you can get a copy of the recording at your expense.",
+     "access_label": "public"
+    },
+    {
+     "passage_id": "publication-556-021",
+     "document": "Publication 556",
+     "section": "If You Do Not Agree",
+     "text": "If you do not agree with the proposed changes, the examiner will explain your appeal rights. If your examination takes place in an IRS office, you can request an immediate meeting with the examiner's supervisor to explain your position. If an agreement is reached, your case will be closed.\n\nIf you cannot reach an agreement with the supervisor at this meeting, or if the examination took place outside of an IRS office, the examiner will write up your case explaining your position and the IRS's position. The examiner will forward your case for processing.",
+     "access_label": "public"
+    }
+   ]
+  },
+  {
+   "question": "When is the deadline to file my tax return?",
+   "answered_by": "none",
+   "top": [
+    {
+     "passage_id": "publication-556-077",
+     "document": "Publication 556",
+     "section": "Time for Filing a Claim for Refund",
+     "text": "Generally, you must file a claim for a credit or refund within 3 years from the date you filed your original return or 2 years from the date you paid the tax, whichever is later. If you do not file a claim within this period, you may no longer be entitled to a credit or a refund.\n\nIf the due date to file a return or a claim for a credit or refund is a Saturday, Sunday, or legal holiday, it is filed on time if it is filed on the next business day. Returns you filed before the due date are considered filed on the due date. This is true even when the due date is a Saturday, Sunday, or legal holiday.",
+     "access_label": "public"
+    },
+    {
+     "passage_id": "publication-556-087",
+     "document": "Publication 556",
+     "section": "Example 1",
+     "text": "You made estimated tax payments of $1,000 and got an automatic extension of time from April 15, 2003, to August 15, 2003, to file your 2002 income tax return. When you filed your return on that date, you paid an additional $200 tax. Three years later, on August 15, 2006, you file an amended return and claim a refund of $700. Because you filed within 3 years after filing your return, you could get a refund of any tax paid after April 15, 2003.",
+     "access_label": "public"
+    },
+    {
+     "passage_id": "publication-556-080",
+     "document": "Publication 556",
+     "section": "Nonfilers can get refund of overpayments paid within 3-year period",
+     "text": "The Tax Court can consider taxes paid during the 3-year period preceding the date of a notice of deficiency for determining any refund due to a nonfiler. This means that if you do not file your return, and you receive a notice of deficiency in the third year after the due date (with extensions) of your return and file suit with the Tax Court to contest the notice of deficiency, you may be able to receive a refund of excessive amounts paid within the 3-year period preceding the date of the notice of deficiency.\n\nThe IRS may postpone for up to 1 year certain tax deadlines, including the time for filing claims for refund, for taxpayers who are affected by a terrorist attack occurring after September 10, 2001. For more information, see Publication 3920.",
+     "access_label": "public"
+    }
+   ]
+  }
+ ]
+}

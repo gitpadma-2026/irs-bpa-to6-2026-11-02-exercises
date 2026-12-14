@@ -1,0 +1,40 @@
+{
+ "ask_parameters": [
+  "question",
+  "asker"
+ ],
+ "index": "course.trainer.passages_index",
+ "row": {
+  "case_id": "CS-2026-0002",
+  "question_sent": "A Form 1040 return was selected for examination. The features that moved its score most are Other income, Deduction as a share of adjusted gross income and Tax withheld. What do the procedure documents say about how the examination works and which records the taxpayer may be asked for?",
+  "passages_found": [
+   {
+    "document": "Publication 556",
+    "section": "The Examination",
+    "text": "An examination usually begins when you are notified that your return has been selected. The IRS will tell you which records you will need. The examination can proceed more easily if you gather your records before any interview.\n\nAny proposed changes to your return will be explained to you or your authorized representative. It is important that you understand the reasons for any proposed changes. You should not hesitate to ask about anything that is unclear to you.\n\nThe IRS must follow the tax laws set forth by Congress in the Internal Revenue Code. The IRS also follows Treasury Regulations, other rules, and procedures that were written to administer the tax laws and court decisions. However, the IRS can lose cases that involve taxpayers with the same issue and still apply its interpretation of the law to your situation.\n\nMost taxpayers agree to changes proposed by examiners, and the examinations are closed at this level. If you do not agree, you can appeal any proposed change by following the procedures provided to you by the IRS. A more complete discussion of appeal rights is found later under Appeal Rights.",
+    "access_label": "public"
+   },
+   {
+    "document": "Publication 556",
+    "section": "If Your Return Is Examined",
+    "text": "Some examinations are handled entirely by mail. Examinations not handled by mail can take place in your home, your place of business, an Internal Revenue office, or the office of your authorized representative. If the time, place, or method is not convenient for you, the examiner will try to work out something more suitable. However, the IRS makes the final determination of when, where, and how the examination will take place.\n\nThroughout the examination, you can act on your own behalf or have someone represent you or accompany you. If you filed a joint return, either you or your spouse, or both, can meet with the IRS. The person representing you can be any federally authorized practitioner, including an attorney, a certified public accountant, an enrolled agent (a person enrolled to practice before the IRS), an enrolled actuary, or the person who prepared the return and signed it as the preparer.\n\nIf you want someone to represent you in your absence, you must furnish that person with proper written authorization. You can use Form 2848 or any other properly written authorization. If you want to consult with an attorney, a certified public accountant, an enrolled agent, or any other person permitted to represent a taxpayer during an interview for examining a tax return or collecting tax, you should make arrangements with that person to be available for the interview. In most cases, the IRS must suspend the interview and reschedule it. The IRS cannot suspend the interview if you are there because of an administrative summons.",
+    "access_label": "public"
+   },
+   {
+    "document": "Publication 556",
+    "section": "Examination of Returns",
+    "text": "Your return may be examined for a variety of reasons, and the examination may take place in any one of several ways. After the examination, if any changes to your tax are proposed, you can either agree with those changes and pay any additional tax you may owe, or you can disagree with the changes and appeal the decision.",
+    "access_label": "public"
+   }
+  ],
+  "answer": "- An examination usually begins when the taxpayer is notified that the return has been selected. [Publication 556, The Examination]\n- The IRS will tell the taxpayer which records will be needed. [Publication 556, The Examination]\n- Some examinations are handled entirely by mail. [Publication 556, If Your Return Is Examined]",
+  "asked_at": "",
+  "score": "yes",
+  "source": "saved",
+  "recorded": false
+ },
+ "predict": "b",
+ "sensitive_field": "no",
+ "claim": "The IRS will tell the taxpayer which records will be needed.",
+ "claim_section": "The Examination"
+}

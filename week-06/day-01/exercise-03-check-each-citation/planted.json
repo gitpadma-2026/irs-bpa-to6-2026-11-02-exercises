@@ -1,0 +1,22 @@
+{
+  "about": "The planted answer for exercise 3: one question, the top 3 passages that course.trainer.passages_index returned for it on 2026-12-08, nearest first, and an answer the course made up. The answer is not a model's reply. Each passage's text is from IRS Publication 556, Examination of Returns, Appeal Rights, and Claims for Refund (https://www.irs.gov/publications/p556), under the heading its section names, read on 2026-12-07. The same for every learner.",
+  "question": "Can an examination be handled by mail, or where else can it take place?",
+  "top3": [
+    {
+      "document": "Publication 556",
+      "section": "If Your Return Is Examined",
+      "text": "Some examinations are handled entirely by mail. Examinations not handled by mail can take place in your home, your place of business, an Internal Revenue office, or the office of your authorized representative. If the time, place, or method is not convenient for you, the examiner will try to work out something more suitable. However, the IRS makes the final determination of when, where, and how the examination will take place.\n\nThroughout the examination, you can act on your own behalf or have someone represent you or accompany you. If you filed a joint return, either you or your spouse, or both, can meet with the IRS. The person representing you can be any federally authorized practitioner, including an attorney, a certified public accountant, an enrolled agent (a person enrolled to practice before the IRS), an enrolled actuary, or the person who prepared the return and signed it as the preparer.\n\nIf you want someone to represent you in your absence, you must furnish that person with proper written authorization. You can use Form 2848 or any other properly written authorization. If you want to consult with an attorney, a certified public accountant, an enrolled agent, or any other person permitted to represent a taxpayer during an interview for examining a tax return or collecting tax, you should make arrangements with that person to be available for the interview. In most cases, the IRS must suspend the interview and reschedule it. The IRS cannot suspend the interview if you are there because of an administrative summons."
+    },
+    {
+      "document": "Publication 556",
+      "section": "Transfers to another area",
+      "text": "Generally, your return is examined in the area where you live. But if your return can be examined more quickly and conveniently in another area, such as where your books and records are located, you can ask to have the case transferred to that area."
+    },
+    {
+      "document": "Publication 556",
+      "section": "Examination of Returns",
+      "text": "Your return may be examined for a variety of reasons, and the examination may take place in any one of several ways. After the examination, if any changes to your tax are proposed, you can either agree with those changes and pay any additional tax you may owe, or you can disagree with the changes and appeal the decision."
+    }
+  ],
+  "answer": "- Some examinations are handled entirely by mail. [Publication 556, If Your Return Is Examined]\n- An examination at your place of business takes no more than one day. [Publication 556, If Your Return Is Examined]\n- You can make a sound recording of the examination interview. [Publication 556, Recordings]"
+}

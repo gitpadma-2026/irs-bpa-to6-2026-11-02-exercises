@@ -1,0 +1,7 @@
+{
+  "marks": ["yes", "yes", "no", "no", "no"],
+  "trace_answer": 3,
+  "trace_row": "miss",
+  "trace_failed": "search",
+  "more_marks": ["yes", "no"]
+}

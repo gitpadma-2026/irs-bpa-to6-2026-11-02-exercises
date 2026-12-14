@@ -1,0 +1,25 @@
+{
+  "about": "The course's saved top 3 and answer for the question that step 2 gives, read when the index or the model cannot be reached (step 'If the model cannot be reached'). The passages' text is from IRS Publication 556 (https://www.irs.gov/publications/p556), read on 2026-12-07. The answer was written by the course in the form the grounded prompt asks for, until the trainer's own run replaces it.",
+  "questions": {
+    "What should a taxpayer do if the same items were examined in one of the two previous years?": {
+      "top3": [
+        {
+          "document": "Publication 556",
+          "section": "Repeat examinations",
+          "text": "The IRS tries to avoid repeat examinations of the same items, but sometimes this happens. If your tax return was examined for the same items in either of the 2 previous years and no change was proposed to your tax liability, please contact the IRS as soon as possible to see if the examination should be discontinued."
+        },
+        {
+          "document": "Publication 556",
+          "section": "The Examination",
+          "text": "An examination usually begins when you are notified that your return has been selected. The IRS will tell you which records you will need. The examination can proceed more easily if you gather your records before any interview.\n\nAny proposed changes to your return will be explained to you or your authorized representative. It is important that you understand the reasons for any proposed changes. You should not hesitate to ask about anything that is unclear to you.\n\nThe IRS must follow the tax laws set forth by Congress in the Internal Revenue Code. The IRS also follows Treasury Regulations, other rules, and procedures that were written to administer the tax laws and court decisions. However, the IRS can lose cases that involve taxpayers with the same issue and still apply its interpretation of the law to your situation.\n\nMost taxpayers agree to changes proposed by examiners, and the examinations are closed at this level. If you do not agree, you can appeal any proposed change by following the procedures provided to you by the IRS. A more complete discussion of appeal rights is found later under Appeal Rights."
+        },
+        {
+          "document": "Publication 556",
+          "section": "Examination of Returns",
+          "text": "Your return may be examined for a variety of reasons, and the examination may take place in any one of several ways. After the examination, if any changes to your tax are proposed, you can either agree with those changes and pay any additional tax you may owe, or you can disagree with the changes and appeal the decision."
+        }
+      ],
+      "answer": "- If the same items were examined in either of the 2 previous years and no change was proposed, the taxpayer should contact the IRS as soon as possible. [Publication 556, Repeat examinations]\n- The IRS will then stop the examination. [Publication 556, Repeat examinations]"
+    }
+  }
+}

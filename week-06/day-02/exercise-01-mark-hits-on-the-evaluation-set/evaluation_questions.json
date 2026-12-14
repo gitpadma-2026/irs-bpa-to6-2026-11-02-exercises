@@ -1,0 +1,68 @@
+{
+  "about": "The course's evaluation set of procedure questions, rows with an expected passage. Exercise 1 runs the first eight, question_id 1 to 8; question_id 9 is in the set for exercise 2's saved answers, and exercise 1 does not mark it. The course made up the questions and answers; each expected passage is a section of IRS Publication 556 in course.procedures.passages. The trainer's setup writes these rows to course.procedures.evaluation_questions; cell 1 reads this copy only when that table is not there.",
+  "questions": [
+    {
+      "question_id": 1,
+      "question": "A taxpayer wants to tape the audit interview. What do they have to do first?",
+      "expected_document": "Publication 556",
+      "expected_section": "Recordings",
+      "expected_answer": "Ask in writing, tell the examiner 10 days in advance, and bring their own recording equipment."
+    },
+    {
+      "question_id": 2,
+      "question": "Can an audit be moved to the city where the taxpayer's business records are kept?",
+      "expected_document": "Publication 556",
+      "expected_section": "Transfers to another area",
+      "expected_answer": "Yes. The taxpayer can ask to have the case transferred to that area if the return can be examined more quickly and conveniently there."
+    },
+    {
+      "question_id": 3,
+      "question": "Which form gets a taxpayer a copy of a return they filed some years ago, and is there a charge?",
+      "expected_document": "Publication 556",
+      "expected_section": "Requesting a copy of your tax return",
+      "expected_answer": "Form 4506. There is a fee, paid when the form is sent."
+    },
+    {
+      "question_id": 4,
+      "question": "The taxpayer accepted the audit changes but has not paid yet. How long after the bill can they pay before more interest is added?",
+      "expected_document": "Publication 556",
+      "expected_section": "If You Agree",
+      "expected_answer": "10 business days from the billing date, or 21 calendar days if the amount due is less than $100,000."
+    },
+    {
+      "question_id": 5,
+      "question": "Up to what amount can someone go to Appeals with a short letter instead of a formal written protest?",
+      "expected_document": "Publication 556",
+      "expected_section": "Small case request",
+      "expected_answer": "When the total amount for any tax period is not more than $25,000."
+    },
+    {
+      "question_id": 6,
+      "question": "Once the IRS formally says more tax is owed, how many days does the taxpayer have to take the case to Tax Court?",
+      "expected_document": "Publication 556",
+      "expected_section": "90-day letter",
+      "expected_answer": "90 days from the date of the notice of deficiency, or 150 days if it is addressed to the taxpayer outside the United States."
+    },
+    {
+      "question_id": 7,
+      "question": "Does the IRS have to warn a taxpayer before it asks their bank or employer about them?",
+      "expected_document": "Publication 556",
+      "expected_section": "Notice of IRS contact of third parties",
+      "expected_answer": "Yes, reasonable notice in advance, except in a pending criminal investigation, when notice would put collection at risk or may lead to reprisal, or when the taxpayer authorized the contact."
+    },
+    {
+      "question_id": 8,
+      "question": "What does it cost to set up monthly payments for a tax bill the taxpayer cannot pay at once?",
+      "expected_document": "Publication 556",
+      "expected_section": "Installment Agreement Request",
+      "expected_answer": "$105 for an approved installment agreement, $52 with payments by electronic funds withdrawal, or a reduced $43 for income below a certain level."
+    },
+    {
+      "question_id": 9,
+      "question": "Where can an examination of a return take place?",
+      "expected_document": "Publication 556",
+      "expected_section": "If Your Return Is Examined",
+      "expected_answer": "By mail, or in the taxpayer's home, place of business, an Internal Revenue office, or the office of the taxpayer's authorized representative; the IRS makes the final decision on when, where and how."
+    }
+  ]
+}

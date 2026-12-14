@@ -1,0 +1,172 @@
+{
+ "about": "The lab's question set: twenty questions about IRS examination procedure, sixteen with an expected passage (a section of IRS Publication 556 in course.procedures.passages) and four the documents cannot answer (expected_section null). Questions 1 to 9 and 17 to 19 are Tuesday's evaluation set; questions 10 to 16 and 20 were written for Thursday's lab. The course made up the questions and the expected answers; each expected answer was read against its passage's text, and each unanswerable question against every passage. MARKED lists the five questions whose answers exercise 1 marks by hand.",
+ "marked": [
+  1,
+  4,
+  6,
+  11,
+  15
+ ],
+ "questions": [
+  {
+   "question_id": 1,
+   "question": "A taxpayer wants to tape the audit interview. What do they have to do first?",
+   "expected_document": "Publication 556",
+   "expected_section": "Recordings",
+   "expected_answer": "Ask in writing, tell the examiner 10 days in advance, and bring their own recording equipment.",
+   "from": "Tuesday"
+  },
+  {
+   "question_id": 2,
+   "question": "Can an audit be moved to the city where the taxpayer's business records are kept?",
+   "expected_document": "Publication 556",
+   "expected_section": "Transfers to another area",
+   "expected_answer": "Yes. The taxpayer can ask to have the case transferred to that area if the return can be examined more quickly and conveniently there.",
+   "from": "Tuesday"
+  },
+  {
+   "question_id": 3,
+   "question": "Which form gets a taxpayer a copy of a return they filed some years ago, and is there a charge?",
+   "expected_document": "Publication 556",
+   "expected_section": "Requesting a copy of your tax return",
+   "expected_answer": "Form 4506. There is a fee, paid when the form is sent.",
+   "from": "Tuesday"
+  },
+  {
+   "question_id": 4,
+   "question": "The taxpayer accepted the audit changes but has not paid yet. How long after the bill can they pay before more interest is added?",
+   "expected_document": "Publication 556",
+   "expected_section": "If You Agree",
+   "expected_answer": "10 business days from the billing date, or 21 calendar days if the amount due is less than $100,000.",
+   "from": "Tuesday"
+  },
+  {
+   "question_id": 5,
+   "question": "Up to what amount can someone go to Appeals with a short letter instead of a formal written protest?",
+   "expected_document": "Publication 556",
+   "expected_section": "Small case request",
+   "expected_answer": "When the total amount for any tax period is not more than $25,000.",
+   "from": "Tuesday"
+  },
+  {
+   "question_id": 6,
+   "question": "Once the IRS formally says more tax is owed, how many days does the taxpayer have to take the case to Tax Court?",
+   "expected_document": "Publication 556",
+   "expected_section": "90-day letter",
+   "expected_answer": "90 days from the date of the notice of deficiency, or 150 days if it is addressed to the taxpayer outside the United States.",
+   "from": "Tuesday"
+  },
+  {
+   "question_id": 7,
+   "question": "Does the IRS have to warn a taxpayer before it asks their bank or employer about them?",
+   "expected_document": "Publication 556",
+   "expected_section": "Notice of IRS contact of third parties",
+   "expected_answer": "Yes, reasonable notice in advance, except in a pending criminal investigation, when notice would put collection at risk or may lead to reprisal, or when the taxpayer authorized the contact.",
+   "from": "Tuesday"
+  },
+  {
+   "question_id": 8,
+   "question": "What does it cost to set up monthly payments for a tax bill the taxpayer cannot pay at once?",
+   "expected_document": "Publication 556",
+   "expected_section": "Installment Agreement Request",
+   "expected_answer": "$105 for an approved installment agreement, $52 with payments by electronic funds withdrawal, or a reduced $43 for income below a certain level.",
+   "from": "Tuesday"
+  },
+  {
+   "question_id": 9,
+   "question": "Where can an examination of a return take place?",
+   "expected_document": "Publication 556",
+   "expected_section": "If Your Return Is Examined",
+   "expected_answer": "By mail, or in the taxpayer's home, place of business, an Internal Revenue office, or the office of the taxpayer's authorized representative; the IRS makes the final decision on when, where and how.",
+   "from": "Tuesday"
+  },
+  {
+   "question_id": 10,
+   "question": "My return was examined two years ago for the same items, and nothing changed. It is being examined for them again. What should I do?",
+   "expected_document": "Publication 556",
+   "expected_section": "Repeat examinations",
+   "expected_answer": "Contact the IRS as soon as possible to see whether the examination should be discontinued.",
+   "from": "Thursday's lab"
+  },
+  {
+   "question_id": 11,
+   "question": "If I can't pay everything I owe, can I ask the IRS to accept a smaller amount?",
+   "expected_document": "Publication 556",
+   "expected_section": "Offer in Compromise",
+   "expected_answer": "Yes, by filing Form 656, Offer in Compromise; the IRS may accept it for the reasons the passage lists.",
+   "from": "Thursday's lab"
+  },
+  {
+   "question_id": 12,
+   "question": "Is there a deadline for asking for money back after I overpaid?",
+   "expected_document": "Publication 556",
+   "expected_section": "Time for Filing a Claim for Refund",
+   "expected_answer": "Within 3 years from the date the original return was filed or 2 years from the date the tax was paid, whichever is later.",
+   "from": "Thursday's lab"
+  },
+  {
+   "question_id": 13,
+   "question": "Which form asks the IRS to reduce interest that built up because of an IRS error or delay?",
+   "expected_document": "Publication 556",
+   "expected_section": "How to request abatement of interest",
+   "expected_answer": "Form 843.",
+   "from": "Thursday's lab"
+  },
+  {
+   "question_id": 14,
+   "question": "Up to what amount can a case go to the Tax Court under the small tax case procedure?",
+   "expected_document": "Publication 556",
+   "expected_section": "Small tax case procedure",
+   "expected_answer": "$50,000 or less for any 1 tax year or period.",
+   "from": "Thursday's lab"
+  },
+  {
+   "question_id": 15,
+   "question": "Who can speak for a taxpayer at an appeals conference?",
+   "expected_document": "Publication 556",
+   "expected_section": "Representation",
+   "expected_answer": "The taxpayer, or any federally authorized practitioner: an attorney, a certified public accountant, an enrolled actuary or an enrolled agent.",
+   "from": "Thursday's lab"
+  },
+  {
+   "question_id": 16,
+   "question": "How do I see the payments and penalties the IRS has on record for me, for free?",
+   "expected_document": "Publication 556",
+   "expected_section": "Requesting a copy of your tax account information",
+   "expected_answer": "Form 4506-T gets a free tax account transcript, which shows payments, penalty assessments and adjustments.",
+   "from": "Thursday's lab"
+  },
+  {
+   "question_id": 17,
+   "question": "How many days does a taxpayer have to send the records the examiner asks for?",
+   "expected_document": null,
+   "expected_section": null,
+   "expected_answer": "the documents do not say",
+   "from": "Tuesday"
+  },
+  {
+   "question_id": 18,
+   "question": "Which form does a taxpayer file to have the examination transferred to another area?",
+   "expected_document": null,
+   "expected_section": null,
+   "expected_answer": "the documents do not say",
+   "from": "Tuesday"
+  },
+  {
+   "question_id": 19,
+   "question": "What is the most tax in dispute that a case can have and still qualify for fast track mediation?",
+   "expected_document": null,
+   "expected_section": null,
+   "expected_answer": "the documents do not say",
+   "from": "Tuesday"
+  },
+  {
+   "question_id": 20,
+   "question": "How long does a fast track mediation session usually last?",
+   "expected_document": null,
+   "expected_section": null,
+   "expected_answer": "the documents do not say",
+   "from": "Thursday's lab"
+  }
+ ]
+}

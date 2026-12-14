@@ -1,0 +1,16 @@
+{
+ "about": "The facts the check reads, as the answer's notebook leaves them, for a run with no Databricks. The two answers are the trainer's saved answers (saved_answers.json). rows_found and the course's 120 passages stand in for the course's passages table, which the trainer's setup builds: decisions.md, Where it ran.",
+ "answers": [
+  {"question": "A taxpayer's return was examined for the same items two years ago, and no change was proposed. What should the taxpayer do now?",
+   "cited": [{"document": "Publication 556", "section": "Repeat examinations"}], "source": "saved"},
+  {"question": "How does a computer score help choose a return for examination?",
+   "cited": [{"document": "Publication 556", "section": "Examination selection criteria"}], "source": "saved"}
+ ],
+ "typed": {"document_1": "Publication 556", "section_1": "Repeat examinations",
+           "document_2": "Publication 556", "section_2": "Examination selection criteria"},
+ "rows_found": [1, 1],
+ "rule": "sections",
+ "predicted": 3,
+ "table": "course.learner_07.passages",
+ "saved": {"mine": 3, "course": 120, "total": 123, "no_section": 0}
+}

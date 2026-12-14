@@ -1,0 +1,32 @@
+{
+ "question": "What should a taxpayer do if the same items were examined in one of the two previous years?",
+ "top3": [
+  {
+   "document": "Publication 556",
+   "section": "Repeat examinations",
+   "text": "The IRS tries to avoid repeat examinations of the same items, but sometimes this happens. If your tax return was examined for the same items in either of the 2 previous years and no change was proposed to your tax liability, please contact the IRS as soon as possible to see if the examination should be discontinued."
+  },
+  {
+   "document": "Publication 556",
+   "section": "If Your Return Is Examined",
+   "text": "Some examinations are handled entirely by mail. Examinations not handled by mail can take place in your home, your place of business, an Internal Revenue office, or the office of your authorized representative. If the time, place, or method is not convenient for you, the examiner will try to work out something more suitable. However, the IRS makes the final determination of when, where, and how the examination will take place."
+  },
+  {
+   "document": "Publication 556",
+   "section": "Notice of IRS contact of third parties",
+   "text": "The IRS must give you reasonable notice before contacting other persons about your tax matters. You must be given reasonable notice in advance that, in examining or collecting your tax liability, the IRS may contact third parties such as your neighbors, banks, employers, or employees. The IRS must also give you notice of specific contacts by providing you with a record of persons contacted on both a periodic basis and upon your request."
+  }
+ ],
+ "answer": "- If the same items were examined in either of the 2 previous years and no change was proposed, the taxpayer should contact the IRS as soon as possible. [Publication 556, Repeat examinations]\n- The IRS will then stop the examination. [Publication 556, Repeat examinations]",
+ "my_marks": [
+  "found",
+  "not found"
+ ],
+ "planted_marks": [
+  "found",
+  "not found",
+  "not returned"
+ ],
+ "failure_not_found": "4",
+ "failure_not_returned": "5"
+}

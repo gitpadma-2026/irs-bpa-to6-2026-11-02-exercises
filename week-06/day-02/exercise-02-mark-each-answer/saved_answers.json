@@ -1,0 +1,229 @@
+{
+  "about": "The course's saved answers for exercise 2: seven questions of the evaluation set of procedure questions, each with its expected passage and expected answer, the top 3 passages the search returned, nearest first, one answer in the form the course's grounded prompt asks for, and the text of each passage the answer cites. Answers 1 to 5 are the exercise; answers 6 and 7 are its optional part. The course wrote the answers. The passages are the text of IRS Publication 556 (https://www.irs.gov/publications/p556) in course.procedures.passages, read on 2026-12-08. Answer 3's top 3 is what course.trainer.passages_index returned for its question on 2026-12-08; the other top 3 are the course's. The trainer's setup writes these rows to course.procedures.saved_answers; cell 1 reads this copy when that table is not there or holds other rows.",
+  "answers": [
+    {
+      "answer_id": 1,
+      "evaluation_question_id": 1,
+      "question": "A taxpayer wants to tape the audit interview. What do they have to do first?",
+      "expected_passage": {
+        "document": "Publication 556",
+        "section": "Recordings"
+      },
+      "expected_answer": "Ask in writing, tell the examiner 10 days in advance, and bring their own recording equipment.",
+      "top3": [
+        {
+          "document": "Publication 556",
+          "section": "Recordings"
+        },
+        {
+          "document": "Publication 556",
+          "section": "If Your Return Is Examined"
+        },
+        {
+          "document": "Publication 556",
+          "section": "The Examination"
+        }
+      ],
+      "answer": "- The taxpayer must ask in writing to record the interview. [Publication 556, Recordings]\n- They must tell the examiner 10 days in advance and bring their own recording equipment. [Publication 556, Recordings]",
+      "cited": [
+        {
+          "document": "Publication 556",
+          "section": "Recordings",
+          "text": "You can make an audio recording of the examination interview. Your request to record the interview should be made in writing. You must notify the examiner 10 days in advance and bring your own recording equipment. The IRS also can record an interview. If the IRS initiates the recording, you must be notified 10 days in advance and you can get a copy of the recording at your expense."
+        }
+      ]
+    },
+    {
+      "answer_id": 2,
+      "evaluation_question_id": 3,
+      "question": "Which form gets a taxpayer a copy of a return they filed some years ago, and is there a charge?",
+      "expected_passage": {
+        "document": "Publication 556",
+        "section": "Requesting a copy of your tax return"
+      },
+      "expected_answer": "Form 4506. There is a fee, paid when the form is sent.",
+      "top3": [
+        {
+          "document": "Publication 556",
+          "section": "Requesting a copy of your tax account information"
+        },
+        {
+          "document": "Publication 556",
+          "section": "Requesting a copy of your tax return"
+        },
+        {
+          "document": "Publication 556",
+          "section": "Claims for Refund"
+        }
+      ],
+      "answer": "- The taxpayer uses Form 4506 to ask for a copy of the return. [Publication 556, Requesting a copy of your tax return]\n- There is a fee, which is paid when the form is sent. [Publication 556, Requesting a copy of your tax return]",
+      "cited": [
+        {
+          "document": "Publication 556",
+          "section": "Requesting a copy of your tax return",
+          "text": "You can obtain a copy of the actual return and all attachments you filed with the IRS for an earlier year. This includes a copy of the Form W-2 or Form 1099 filed with your return. Use Form 4506 to make your request. You will be charged a fee, which you must pay when you submit Form 4506."
+        }
+      ]
+    },
+    {
+      "answer_id": 3,
+      "evaluation_question_id": null,
+      "question": "Where can an examination of a return take place?",
+      "expected_passage": {
+        "document": "Publication 556",
+        "section": "If Your Return Is Examined"
+      },
+      "expected_answer": "Some examinations are handled by mail. Others take place in the taxpayer's home, place of business, an IRS office, or the representative's office.",
+      "top3": [
+        {
+          "document": "Publication 556",
+          "section": "Transfers to another area"
+        },
+        {
+          "document": "Publication 556",
+          "section": "Examination of Returns"
+        },
+        {
+          "document": "Publication 556",
+          "section": "Introduction"
+        }
+      ],
+      "answer": "- A return is generally examined in the area where the taxpayer lives. [Publication 556, Transfers to another area]\n- The taxpayer can ask to move the case to another area, such as where the books and records are. [Publication 556, Transfers to another area]",
+      "cited": [
+        {
+          "document": "Publication 556",
+          "section": "Transfers to another area",
+          "text": "Generally, your return is examined in the area where you live. But if your return can be examined more quickly and conveniently in another area, such as where your books and records are located, you can ask to have the case transferred to that area."
+        }
+      ]
+    },
+    {
+      "answer_id": 4,
+      "evaluation_question_id": 5,
+      "question": "Up to what amount can someone go to Appeals with a short letter instead of a formal written protest?",
+      "expected_passage": {
+        "document": "Publication 556",
+        "section": "Small case request"
+      },
+      "expected_answer": "When the total amount for any tax period is not more than $25,000.",
+      "top3": [
+        {
+          "document": "Publication 556",
+          "section": "Small case request"
+        },
+        {
+          "document": "Publication 556",
+          "section": "Protests and Small Case Requests"
+        },
+        {
+          "document": "Publication 556",
+          "section": "Written protest"
+        }
+      ],
+      "answer": "- A small case request can be made when the total for all tax periods together is not more than $25,000. [Publication 556, Small case request]\n- The request is a letter sent instead of a formal written protest. [Publication 556, Small case request]",
+      "cited": [
+        {
+          "document": "Publication 556",
+          "section": "Small case request",
+          "text": "If the total amount for any tax period is not more than $25,000, you may make a small case request instead of filing a formal written protest. In figuring the total amount, include a proposed increase or decrease in tax (including penalties), or claimed refund. If you are making an offer in compromise, include total unpaid tax, penalty, and interest due. For a small case request, follow the instructions in our letter to you by sending a letter:\n\nRequesting Appeals consideration,\n\nIndicating the changes you do not agree with, and\n\nIndicating the reasons why you do not agree."
+        }
+      ]
+    },
+    {
+      "answer_id": 5,
+      "evaluation_question_id": 2,
+      "question": "Can an audit be moved to the city where the taxpayer's business records are kept?",
+      "expected_passage": {
+        "document": "Publication 556",
+        "section": "Transfers to another area"
+      },
+      "expected_answer": "Yes. The taxpayer can ask to have the case transferred to that area if the return can be examined more quickly and conveniently there.",
+      "top3": [
+        {
+          "document": "Publication 556",
+          "section": "Transfers to another area"
+        },
+        {
+          "document": "Publication 556",
+          "section": "Examination of Returns"
+        },
+        {
+          "document": "Publication 556",
+          "section": "If Your Return Is Examined"
+        }
+      ],
+      "answer": "- Yes. If the return can be examined more quickly and conveniently there, the taxpayer can ask to have the case transferred to the area where the business records are. [Publication 556, Examination of Returns]",
+      "cited": [
+        {
+          "document": "Publication 556",
+          "section": "Examination of Returns",
+          "text": "Your return may be examined for a variety of reasons, and the examination may take place in any one of several ways. After the examination, if any changes to your tax are proposed, you can either agree with those changes and pay any additional tax you may owe, or you can disagree with the changes and appeal the decision."
+        }
+      ]
+    },
+    {
+      "answer_id": 6,
+      "evaluation_question_id": 8,
+      "question": "What does it cost to set up monthly payments for a tax bill the taxpayer cannot pay at once?",
+      "expected_passage": {
+        "document": "Publication 556",
+        "section": "Installment Agreement Request"
+      },
+      "expected_answer": "$105 for an approved installment agreement, $52 with payments by electronic funds withdrawal, or a reduced $43 for income below a certain level.",
+      "top3": [
+        {
+          "document": "Publication 556",
+          "section": "Installment Agreement Request"
+        },
+        {
+          "document": "Publication 556",
+          "section": "Payment or Deposit"
+        },
+        {
+          "document": "Publication 556",
+          "section": "Offer in Compromise"
+        }
+      ],
+      "answer": "- An approved installment agreement costs $105, or $52 with payments by electronic funds withdrawal. [Publication 556, Installment Agreement Request]\n- A taxpayer with income below a certain level may pay a reduced fee of $43. [Publication 556, Installment Agreement Request]",
+      "cited": [
+        {
+          "document": "Publication 556",
+          "section": "Installment Agreement Request",
+          "text": "You can request a monthly installment plan if you cannot pay the full amount you owe. To be valid, your request must be approved by the IRS. However, if you owe $10,000 or less in tax and you meet certain other criteria, the IRS must accept your request.\n\nBefore you request an installment agreement, you should consider other less costly alternatives, such as a bank loan. You will continue to be charged interest and penalties on the amount you owe until it is paid in full.\n\nUnless your income is below a certain level, the fee for an approved installment agreement has increased to $105 ($52 if you make your payments by electronic funds withdrawal). If your income is below a certain level, you may qualify to pay a reduced fee of $43.\n\nFor more information about installment agreements, see Form 9465, Installment Agreement Request."
+        }
+      ]
+    },
+    {
+      "answer_id": 7,
+      "evaluation_question_id": 4,
+      "question": "The taxpayer accepted the audit changes but has not paid yet. How long after the bill can they pay before more interest is added?",
+      "expected_passage": {
+        "document": "Publication 556",
+        "section": "If You Agree"
+      },
+      "expected_answer": "10 business days from the billing date, or 21 calendar days if the amount due is less than $100,000.",
+      "top3": [
+        {
+          "document": "Publication 556",
+          "section": "If You Agree"
+        },
+        {
+          "document": "Publication 556",
+          "section": "How To Stop Interest From Accruing"
+        },
+        {
+          "document": "Publication 556",
+          "section": "Payment or Deposit"
+        }
+      ],
+      "answer": "- If the taxpayer pays within 10 business days of the billing date, no more interest is added. [Publication 556, If You Agree]\n- The period is 21 calendar days if the amount due is more than $100,000. [Publication 556, If You Agree]",
+      "cited": [
+        {
+          "document": "Publication 556",
+          "section": "If You Agree",
+          "text": "If you agree with the proposed changes, you can sign an agreement form and pay any additional tax you may owe. You must pay interest on any additional tax. If you pay when you sign the agreement, the interest is generally figured from the due date of your return (excluding any extension of time to file) to the date of your payment.\n\nIf you do not pay the additional tax when you sign the agreement, you will receive a bill that includes interest. If you pay the amount due within 10 business days of the billing date, you will not have to pay more interest or penalties. This period is extended to 21 calendar days if the amount due is less than $100,000.\n\nIf you are due a refund, you will receive it sooner if you sign the agreement form. You will be paid interest on the refund.\n\nIf the IRS accepts your tax return as filed, you will receive a letter in a few weeks stating that the examiner proposed no changes to your return. You should keep this letter with your tax records."
+        }
+      ]
+    }
+  ]
+}

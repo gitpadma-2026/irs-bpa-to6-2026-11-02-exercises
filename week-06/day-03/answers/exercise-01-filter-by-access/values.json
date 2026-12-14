@@ -1,0 +1,150 @@
+{
+ "question": "Who checks a return before an examiner starts the examination?",
+ "before": [
+  {
+   "asker": "analyst",
+   "group": "procedures-staff",
+   "labels": null,
+   "question": "Who checks a return before an examiner starts the examination?",
+   "top3": [
+    {
+     "passage_id": "internal-selection-review-001",
+     "document": "Internal procedure: selection review",
+     "section": "Before a selected return goes to an examiner",
+     "text": "Made up by the course for training. This is not an IRS document. A return that the case-selection model ranks for review goes first to a selection reviewer, not to an examiner. The reviewer reads the return and the three features that moved its score most. The reviewer sends the return to an examiner only when a second reviewer agrees. Each examiner group takes at most 40 selected returns from one market segment in a month.",
+     "access_label": "restricted"
+    },
+    {
+     "passage_id": "publication-556-008",
+     "document": "Publication 556",
+     "section": "Examination of Returns",
+     "text": "Your return may be examined for a variety of reasons, and the examination may take place in any one of several ways. After the examination, if any changes to your tax are proposed, you can either agree with those changes and pay any additional tax you may owe, or you can disagree with the changes and appeal the decision.",
+     "access_label": "public"
+    },
+    {
+     "passage_id": "publication-556-019",
+     "document": "Publication 556",
+     "section": "The Examination",
+     "text": "An examination usually begins when you are notified that your return has been selected. The IRS will tell you which records you will need. The examination can proceed more easily if you gather your records before any interview.\n\nAny proposed changes to your return will be explained to you or your authorized representative. It is important that you understand the reasons for any proposed changes. You should not hesitate to ask about anything that is unclear to you.\n\nThe IRS must follow the tax laws set forth by Congress in the Internal Revenue Code. The IRS also follows Treasury Regulations, other rules, and procedures that were written to administer the tax laws and court decisions. However, the IRS can lose cases that involve taxpayers with the same issue and still apply its interpretation of the law to your situation.\n\nMost taxpayers agree to changes proposed by examiners, and the examinations are closed at this level. If you do not agree, you can appeal any proposed change by following the procedures provided to you by the IRS. A more complete discussion of appeal rights is found later under Appeal Rights.",
+     "access_label": "public"
+    }
+   ],
+   "source": "saved"
+  },
+  {
+   "asker": "examiner",
+   "group": "examiners",
+   "labels": null,
+   "question": "Who checks a return before an examiner starts the examination?",
+   "top3": [
+    {
+     "passage_id": "internal-selection-review-001",
+     "document": "Internal procedure: selection review",
+     "section": "Before a selected return goes to an examiner",
+     "text": "Made up by the course for training. This is not an IRS document. A return that the case-selection model ranks for review goes first to a selection reviewer, not to an examiner. The reviewer reads the return and the three features that moved its score most. The reviewer sends the return to an examiner only when a second reviewer agrees. Each examiner group takes at most 40 selected returns from one market segment in a month.",
+     "access_label": "restricted"
+    },
+    {
+     "passage_id": "publication-556-008",
+     "document": "Publication 556",
+     "section": "Examination of Returns",
+     "text": "Your return may be examined for a variety of reasons, and the examination may take place in any one of several ways. After the examination, if any changes to your tax are proposed, you can either agree with those changes and pay any additional tax you may owe, or you can disagree with the changes and appeal the decision.",
+     "access_label": "public"
+    },
+    {
+     "passage_id": "publication-556-019",
+     "document": "Publication 556",
+     "section": "The Examination",
+     "text": "An examination usually begins when you are notified that your return has been selected. The IRS will tell you which records you will need. The examination can proceed more easily if you gather your records before any interview.\n\nAny proposed changes to your return will be explained to you or your authorized representative. It is important that you understand the reasons for any proposed changes. You should not hesitate to ask about anything that is unclear to you.\n\nThe IRS must follow the tax laws set forth by Congress in the Internal Revenue Code. The IRS also follows Treasury Regulations, other rules, and procedures that were written to administer the tax laws and court decisions. However, the IRS can lose cases that involve taxpayers with the same issue and still apply its interpretation of the law to your situation.\n\nMost taxpayers agree to changes proposed by examiners, and the examinations are closed at this level. If you do not agree, you can appeal any proposed change by following the procedures provided to you by the IRS. A more complete discussion of appeal rights is found later under Appeal Rights.",
+     "access_label": "public"
+    }
+   ],
+   "source": "saved"
+  }
+ ],
+ "labels": {
+  "procedures-staff": [
+   "restricted",
+   "public"
+  ],
+  "examiners": [
+   "public"
+  ]
+ },
+ "after": [
+  {
+   "asker": "analyst",
+   "group": "procedures-staff",
+   "labels": [
+    "restricted",
+    "public"
+   ],
+   "question": "Who checks a return before an examiner starts the examination?",
+   "top3": [
+    {
+     "passage_id": "internal-selection-review-001",
+     "document": "Internal procedure: selection review",
+     "section": "Before a selected return goes to an examiner",
+     "text": "Made up by the course for training. This is not an IRS document. A return that the case-selection model ranks for review goes first to a selection reviewer, not to an examiner. The reviewer reads the return and the three features that moved its score most. The reviewer sends the return to an examiner only when a second reviewer agrees. Each examiner group takes at most 40 selected returns from one market segment in a month.",
+     "access_label": "restricted"
+    },
+    {
+     "passage_id": "publication-556-008",
+     "document": "Publication 556",
+     "section": "Examination of Returns",
+     "text": "Your return may be examined for a variety of reasons, and the examination may take place in any one of several ways. After the examination, if any changes to your tax are proposed, you can either agree with those changes and pay any additional tax you may owe, or you can disagree with the changes and appeal the decision.",
+     "access_label": "public"
+    },
+    {
+     "passage_id": "publication-556-019",
+     "document": "Publication 556",
+     "section": "The Examination",
+     "text": "An examination usually begins when you are notified that your return has been selected. The IRS will tell you which records you will need. The examination can proceed more easily if you gather your records before any interview.\n\nAny proposed changes to your return will be explained to you or your authorized representative. It is important that you understand the reasons for any proposed changes. You should not hesitate to ask about anything that is unclear to you.\n\nThe IRS must follow the tax laws set forth by Congress in the Internal Revenue Code. The IRS also follows Treasury Regulations, other rules, and procedures that were written to administer the tax laws and court decisions. However, the IRS can lose cases that involve taxpayers with the same issue and still apply its interpretation of the law to your situation.\n\nMost taxpayers agree to changes proposed by examiners, and the examinations are closed at this level. If you do not agree, you can appeal any proposed change by following the procedures provided to you by the IRS. A more complete discussion of appeal rights is found later under Appeal Rights.",
+     "access_label": "public"
+    }
+   ],
+   "source": "saved"
+  },
+  {
+   "asker": "examiner",
+   "group": "examiners",
+   "labels": [
+    "public"
+   ],
+   "question": "Who checks a return before an examiner starts the examination?",
+   "top3": [
+    {
+     "passage_id": "publication-556-008",
+     "document": "Publication 556",
+     "section": "Examination of Returns",
+     "text": "Your return may be examined for a variety of reasons, and the examination may take place in any one of several ways. After the examination, if any changes to your tax are proposed, you can either agree with those changes and pay any additional tax you may owe, or you can disagree with the changes and appeal the decision.",
+     "access_label": "public"
+    },
+    {
+     "passage_id": "publication-556-019",
+     "document": "Publication 556",
+     "section": "The Examination",
+     "text": "An examination usually begins when you are notified that your return has been selected. The IRS will tell you which records you will need. The examination can proceed more easily if you gather your records before any interview.\n\nAny proposed changes to your return will be explained to you or your authorized representative. It is important that you understand the reasons for any proposed changes. You should not hesitate to ask about anything that is unclear to you.\n\nThe IRS must follow the tax laws set forth by Congress in the Internal Revenue Code. The IRS also follows Treasury Regulations, other rules, and procedures that were written to administer the tax laws and court decisions. However, the IRS can lose cases that involve taxpayers with the same issue and still apply its interpretation of the law to your situation.\n\nMost taxpayers agree to changes proposed by examiners, and the examinations are closed at this level. If you do not agree, you can appeal any proposed change by following the procedures provided to you by the IRS. A more complete discussion of appeal rights is found later under Appeal Rights.",
+     "access_label": "public"
+    },
+    {
+     "passage_id": "publication-556-003",
+     "document": "Publication 556",
+     "section": "Introduction",
+     "text": "The Internal Revenue Service (IRS) accepts most federal tax returns as filed. However, the IRS examines (or audits) some returns to determine if income, expenses, and credits are being reported accurately.\n\nIf your return is selected for examination, it does not suggest that you made an error or are dishonest. Returns are chosen by computerized screening, by random sample, or by an income document matching program. See Examination selection criteria, later. You should also know that many examinations result in a refund or acceptance of the tax return without change.\n\nThis publication discusses general rules and procedures that the IRS follows in examinations. It explains what happens during an examination and your appeal rights, both within the IRS and in the federal court system. It also explains how to file a claim for refund of tax you already paid.\n\nAs a taxpayer, you have the right to be treated fairly, professionally, promptly, and courteously by IRS employees. Publication 1, Your Rights as a Taxpayer, explains your rights when dealing with the IRS.",
+     "access_label": "public"
+    }
+   ],
+   "source": "saved"
+  }
+ ],
+ "test_result": {
+  "passed": true,
+  "labels": [
+   "public"
+  ],
+  "questions": 3,
+  "found": [],
+  "source": "saved"
+ }
+}

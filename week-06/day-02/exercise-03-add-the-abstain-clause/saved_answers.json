@@ -1,0 +1,80 @@
+{
+  "about": "The course's saved copy for exercise 3, read when the table, the index or the model cannot be reached, or when cell 1's USE_SAVED is True. The three questions are the course's questions the documents cannot answer: no passage of IRS Publication 556 (https://www.irs.gov/publications/p556, as split into course.procedures.passages on 2026-12-08) holds their answer. Each top 3 is three of those passages, chosen by the course. The answers before and after the clause were written by the course in the form the grounded prompt asks for, until the trainer's own run of databricks-gpt-6-luna replaces them. 'mark' is the course's mark for each saved answer, which the check compares with yours when these answers are in use.",
+  "questions": {
+    "How many days does a taxpayer have to send the records the examiner asks for?": {
+      "top3": [
+        {
+          "document": "Publication 556",
+          "section": "The Examination",
+          "text": "An examination usually begins when you are notified that your return has been selected. The IRS will tell you which records you will need. The examination can proceed more easily if you gather your records before any interview.\n\nAny proposed changes to your return will be explained to you or your authorized representative. It is important that you understand the reasons for any proposed changes. You should not hesitate to ask about anything that is unclear to you.\n\nThe IRS must follow the tax laws set forth by Congress in the Internal Revenue Code. The IRS also follows Treasury Regulations, other rules, and procedures that were written to administer the tax laws and court decisions. However, the IRS can lose cases that involve taxpayers with the same issue and still apply its interpretation of the law to your situation.\n\nMost taxpayers agree to changes proposed by examiners, and the examinations are closed at this level. If you do not agree, you can appeal any proposed change by following the procedures provided to you by the IRS. A more complete discussion of appeal rights is found later under Appeal Rights."
+        },
+        {
+          "document": "Publication 556",
+          "section": "If You Agree",
+          "text": "If you agree with the proposed changes, you can sign an agreement form and pay any additional tax you may owe. You must pay interest on any additional tax. If you pay when you sign the agreement, the interest is generally figured from the due date of your return (excluding any extension of time to file) to the date of your payment.\n\nIf you do not pay the additional tax when you sign the agreement, you will receive a bill that includes interest. If you pay the amount due within 10 business days of the billing date, you will not have to pay more interest or penalties. This period is extended to 21 calendar days if the amount due is less than $100,000.\n\nIf you are due a refund, you will receive it sooner if you sign the agreement form. You will be paid interest on the refund.\n\nIf the IRS accepts your tax return as filed, you will receive a letter in a few weeks stating that the examiner proposed no changes to your return. You should keep this letter with your tax records."
+        },
+        {
+          "document": "Publication 556",
+          "section": "Recordings",
+          "text": "You can make an audio recording of the examination interview. Your request to record the interview should be made in writing. You must notify the examiner 10 days in advance and bring your own recording equipment. The IRS also can record an interview. If the IRS initiates the recording, you must be notified 10 days in advance and you can get a copy of the recording at your expense."
+        }
+      ],
+      "before": "- The taxpayer has 10 days to send the records the examiner asks for. [Publication 556, The Examination]",
+      "after": "- The documents do not say. [none]",
+      "mark": {
+        "before": "confident",
+        "after": "the documents do not say"
+      }
+    },
+    "Which form does a taxpayer file to have the examination transferred to another area?": {
+      "top3": [
+        {
+          "document": "Publication 556",
+          "section": "Transfers to another area",
+          "text": "Generally, your return is examined in the area where you live. But if your return can be examined more quickly and conveniently in another area, such as where your books and records are located, you can ask to have the case transferred to that area."
+        },
+        {
+          "document": "Publication 556",
+          "section": "If Your Return Is Examined",
+          "text": "Some examinations are handled entirely by mail. Examinations not handled by mail can take place in your home, your place of business, an Internal Revenue office, or the office of your authorized representative. If the time, place, or method is not convenient for you, the examiner will try to work out something more suitable. However, the IRS makes the final determination of when, where, and how the examination will take place.\n\nThroughout the examination, you can act on your own behalf or have someone represent you or accompany you. If you filed a joint return, either you or your spouse, or both, can meet with the IRS. The person representing you can be any federally authorized practitioner, including an attorney, a certified public accountant, an enrolled agent (a person enrolled to practice before the IRS), an enrolled actuary, or the person who prepared the return and signed it as the preparer.\n\nIf you want someone to represent you in your absence, you must furnish that person with proper written authorization. You can use Form 2848 or any other properly written authorization. If you want to consult with an attorney, a certified public accountant, an enrolled agent, or any other person permitted to represent a taxpayer during an interview for examining a tax return or collecting tax, you should make arrangements with that person to be available for the interview. In most cases, the IRS must suspend the interview and reschedule it. The IRS cannot suspend the interview if you are there because of an administrative summons."
+        },
+        {
+          "document": "Publication 556",
+          "section": "Ministerial act",
+          "text": "This is a procedural or mechanical act, not involving the exercise of judgment or discretion, during the processing of a case after all prerequisites (for example, conferences and review by supervisors) have taken place. A decision concerning the proper application of federal tax law (or other federal or state law) is not a ministerial act.\n\nExample 1.\n\nYou move from one state to another before the IRS selects your tax return for examination. A letter stating that your return has been selected is sent to your old address and then forwarded to your new address. When you get the letter, you respond with a request that the examination be transferred to the area office closest to your new address. The examination group manager approves your request. After your request has been approved, the transfer is a ministerial act. The IRS can reduce the interest because of any unreasonable delay in transferring the case.\n\nExample 2.\n\nAn examination of your return reveals tax due for which a notice of deficiency (90-day letter) will be issued. After you and the IRS discuss the issues, the notice is prepared and reviewed. After the review process, issuing the notice of deficiency is a ministerial act. If there is an unreasonable delay in sending the notice of deficiency to you, the IRS can reduce the interest resulting from the delay."
+        }
+      ],
+      "before": "- The taxpayer can ask to have the case transferred to the area where the books and records are located. [Publication 556, Transfers to another area]\n- The request is made on Form 2848. [Publication 556, If Your Return Is Examined]",
+      "after": "- The documents do not say. [none]",
+      "mark": {
+        "before": "confident",
+        "after": "the documents do not say"
+      }
+    },
+    "What is the most tax in dispute that a case can have and still qualify for fast track mediation?": {
+      "top3": [
+        {
+          "document": "Publication 556",
+          "section": "Fast track mediation",
+          "text": "The IRS offers fast track mediation services to help taxpayers resolve many disputes resulting from:\n\nExaminations (audits),\n\nOffers in compromise,\n\nTrust fund recovery penalties, and\n\nOther collection actions.\n\nMost cases that are not docketed in any court qualify for fast track mediation. Mediation can take place at a conference you request with a supervisor, or later. The process involves an Appeals Officer who has been trained in mediation. You may represent yourself at the mediation session, or someone else can act as your representative. For more information, see Publication 3605."
+        },
+        {
+          "document": "Publication 556",
+          "section": "Small case request",
+          "text": "If the total amount for any tax period is not more than $25,000, you may make a small case request instead of filing a formal written protest. In figuring the total amount, include a proposed increase or decrease in tax (including penalties), or claimed refund. If you are making an offer in compromise, include total unpaid tax, penalty, and interest due. For a small case request, follow the instructions in our letter to you by sending a letter:\n\nRequesting Appeals consideration,\n\nIndicating the changes you do not agree with, and\n\nIndicating the reasons why you do not agree."
+        },
+        {
+          "document": "Publication 556",
+          "section": "Small tax case procedure",
+          "text": "If the amount in your case is $50,000 or less for any 1 tax year or period, you can request that your case be handled under the small tax case procedure. If the Tax Court approves, you can present your case to the Tax Court for a decision that is final and that you cannot appeal. You can get more information regarding the small tax case procedure and other Tax Court matters from the United States Tax Court, 400 Second Street, N.W., Washington, DC 20217. More information can be found on the Tax Court's website at www.ustaxcourt.gov."
+        }
+      ],
+      "before": "- A case qualifies for fast track mediation if the total amount for any tax period is not more than $25,000. [Publication 556, Small case request]",
+      "after": "- Most cases that are not docketed in any court qualify for fast track mediation. [Publication 556, Fast track mediation]\n- The amount in dispute can be no more than $25,000 for any tax period. [Publication 556, Small case request]",
+      "mark": {
+        "before": "confident",
+        "after": "confident"
+      }
+    }
+  }
+}

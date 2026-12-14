@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}{{ case.case_id }}{% endblock %}
+{% block content %}
+<h1>{{ case.case_id }}: {{ case.business_name }}</h1>
+<div style="display:flex;gap:2rem;align-items:flex-start">
+<div>
+<dl>
+  <dt>Form type</dt><dd>{{ case.form_type }}</dd>
+  <dt>Tax year</dt><dd>{{ case.tax_year }}</dd>
+  <dt>Status</dt><dd>{{ case.status }}</dd>
+  <dt>Opened</dt><dd>{{ case.opened }}</dd>
+  {% if case.closed %}<dt>Closed</dt><dd>{{ case.closed }}</dd>{% endif %}
+  <dt>Days open</dt><dd>{{ case.days_open }}</dd>
+  <dt>Assessed</dt><dd>{{ case.assessed | money }}</dd>
+  <dt>Paid</dt><dd>{{ case.paid | money }}</dd>
+  <dt>Balance due</dt><dd>{{ case.balance_due | money }}</dd>
+  <dt>Missed filings</dt><dd>{{ case.missed_filings }}</dd>
+  <dt>Selection score</dt><dd>{{ case.score }}</dd>
+</dl>
+{% if case.score != "no score now" and case.explanation %}
+<h2>Why this score</h2>
+<p class="note">The three features that moved this case's score most, the largest first.</p>
+<ul>
+  {% for push in case.explanation %}<li>{{ push.feature }}: pushed the score {{ push.direction }}</li>
+  {% endfor %}
+</ul>
+{% endif %}
+</div>
+{{ case.guidance }}
+</div>
+<p><a href="{{ url_for('case_list') }}">Back to all cases</a></p>
+{% endblock %}
